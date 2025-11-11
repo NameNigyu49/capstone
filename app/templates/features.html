@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><meta charset="UTF-8"><title>핵심 기능</title></head>
+<body>
+    <h2>핵심 기능</h2>
+    <h3>사용자 버전</h3>
+    <ul>
+        {% for f in features.user_version %}
+            <li>{{ f }}</li>
+        {% endfor %}
+    </ul>
+
+    <h3>보호자 버전</h3>
+    <ul>
+        {% for f in features.guardian_version %}
+            <li>{{ f }}</li>
+        {% endfor %}
+    </ul>
+    <a href="/">← 메인으로 돌아가기</a>
+</body>
+</html>

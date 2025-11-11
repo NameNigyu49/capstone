@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><meta charset="UTF-8"><title>실용적 근거</title></head>
+<body>
+    <h2>실용적 근거</h2>
+    <h3>문제의 배경</h3>
+    <ul>
+        {% for item in rationale.problem_background %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+    <h3>문제 정리</h3>
+    <ul>
+        {% for item in rationale.problem_summary %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+    <h3>해결 방식 - {{ rationale.solution.concept }}</h3>
+    <p>{{ rationale.solution.definition }}</p>
+    <h4>장점</h4>
+    <ul>
+        {% for adv in rationale.solution.advantages %}
+            <li>{{ adv }}</li>
+        {% endfor %}
+    </ul>
+    <a href="/">← 메인으로 돌아가기</a>
+</body>
+</html>
